@@ -1,0 +1,13 @@
+/build/
+/Projet20-Java.zip
+*.class
+*.properties
+*.bak
+*.lock
+*.tmp
+.env*
+.parc-java/
+.idea/
+.vscode/
+bin/
+out/
