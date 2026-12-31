@@ -17,7 +17,7 @@ javac --release 17 -encoding UTF-8 -d build -sourcepath src src\Main.java tests\
 java -cp build Verification
 ~~~
 
-Le test remplace les trois captures de démonstration dans rapport. Le diagramme de Rapport.md se lit dans une visionneuse Markdown compatible Mermaid. Avant le dépôt, ajouter les noms du binôme et préciser la répartition réelle des tâches.
+Le test remplace les quatre captures de démonstration dans rapport. Le diagramme de Rapport.md se lit dans une visionneuse Markdown compatible Mermaid. Avant le dépôt, ajouter les noms du binôme et préciser la répartition réelle des tâches.
 
 
 
@@ -27,7 +27,7 @@ Le fichier catalogue/modeles.tsv est chargé au lancement depuis la racine du pr
 
 ## Travailler en équipe
 
-Après acceptation de l’invitation, utiliser le bouton Code sur GitHub pour cloner le dépôt dans VS Code. Ouvrir la racine du dossier et lancer Lancer.bat sous Windows. Chaque membre dispose de son propre registre local. Le catalogue est partagé avec le code, les clients et les affectations restent sur chaque ordinateur.
+Pour contribuer depuis le lien public, cliquer sur Fork puis Create fork. Utiliser le bouton Code de votre copie pour la cloner dans VS Code. Les collaborateurs invités peuvent cloner directement le dépôt principal. Ouvrir la racine du dossier et lancer Lancer.bat sous Windows. Chaque membre dispose de son propre registre local. Le catalogue est partagé avec le code, les clients et les affectations restent sur chaque ordinateur.
 
 Pour une modification, partir de main à jour et créer une branche descriptive. Exemple pour le formulaire client.
 
@@ -45,4 +45,5 @@ git commit -m "Améliorer la saisie du client"
 git push -u origin formulaire-client
 ~~~
 
-Sur GitHub, ouvrir une pull request vers main pour que le binôme puisse relire les changements avant fusion. Utiliser uniquement des données fictives dans les captures du rapport.
+Sur GitHub, ouvrir une pull request vers Mehdilrt05/ParcIT-Java, branche main pour que le binôme puisse relire les changements avant fusion. Utiliser uniquement des données fictives dans les captures du rapport.
+
